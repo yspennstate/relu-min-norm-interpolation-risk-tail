@@ -1,5 +1,7 @@
 # The risk tail of minimum-norm ReLU interpolation on the sphere
 
+Zenodo: [doi:10.5281/zenodo.24258719](https://doi.org/10.5281/zenodo.24258719) (all versions).
+
 Yitzchak Shmalo
 
 Paper: [paper/main.pdf](paper/main.pdf)
